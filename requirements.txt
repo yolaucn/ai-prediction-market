@@ -1,0 +1,10 @@
+# AI Prediction Market Simulator
+# Python 3.8+
+
+# No external dependencies required for basic version
+# All functionality uses Python standard library
+
+# Optional: For future enhancements
+# numpy>=1.20.0
+# matplotlib>=3.3.0
+# pandas>=1.2.0

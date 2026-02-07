@@ -1,0 +1,31 @@
+[project]
+name = "ai-prediction-market"
+version = "0.1.0"
+description = "A Python simulator for multi-agent AI prediction markets using market mechanisms to aggregate collective intelligence"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+authors = [
+    { name = "liuyi", email = "yolaucn@gmail.com" }
+]
+keywords = ["ai", "prediction-market", "multi-agent", "collective-intelligence", "machine-learning"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/yolaucn/ai-prediction-market"
+Repository = "https://github.com/yolaucn/ai-prediction-market"
+Documentation = "https://github.com/yolaucn/ai-prediction-market/blob/main/README.md"
+Issues = "https://github.com/yolaucn/ai-prediction-market/issues"
